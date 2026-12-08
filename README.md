@@ -275,10 +275,12 @@ One important limit today: memory used by strings and lists is only released whe
 
 <br/>
 
-## ◆ Author
+## License
 
-Created by **[Samuel Pedroso](https://github.com/Samuelpedroso-dev)**, Brazil. Released under the MIT license.
+MIT. See [LICENSE](LICENSE).
 
-If Nyx interests you, a ⭐ helps the project grow.
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:A371F7&height=90&section=footer" width="100%" />
+Built by [Samuel Pedroso](https://github.com/Samuelpedroso-dev) · [LinkedIn](https://linkedin.com/in/samuelpedroso)
+
+</div>
